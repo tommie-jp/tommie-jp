@@ -7,9 +7,9 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-@tommie--jp-181717?logo=github)](https://github.com/tommie-jp)
 
-<div align="right">更新日: 2026-10-21</div>
+<div align="right">更新日: 2026-12-30</div>
 
-> 💼 お仕事のご相談を歓迎しています。リアルタイム Web・組込み・低レベル最適化を横断してお手伝いできます。プロジェクトの商品化などにご興味のある方も、お気軽に [open.tommie@gmail.com](mailto:open.tommie@gmail.com) までご連絡ください。
+> 💼 お仕事のご相談を歓迎しています。リアルタイム Web・組込み・低レベル最適化を横断してお手伝いできます。プロジェクトの商品化などにご興味のある方も、お気軽に [open.tommie+github@gmail.com](mailto:open.tommie%2Bgithub@gmail.com) までご連絡ください。
 
 - 在住
   - 日本・東京都
@@ -94,4 +94,4 @@
 
 - GitHub: [@tommie-jp](https://github.com/tommie-jp)
 - X: [@tommie_nico](https://x.com/tommie_nico)
-- Email: [open.tommie@gmail.com](mailto:open.tommie@gmail.com)
+- Email: [open.tommie+github@gmail.com](mailto:open.tommie%2Bgithub@gmail.com)

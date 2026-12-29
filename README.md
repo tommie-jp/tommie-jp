@@ -7,9 +7,9 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-@tommie--jp-181717?logo=github)](https://github.com/tommie-jp)
 
-<div align="right">Updated: 2026-10-21</div>
+<div align="right">Updated: 2026-12-30</div>
 
-> 💼 I'm open to work opportunities. I can help across real-time web, embedded systems, and low-level optimization. If you're interested in collaborating — including productizing any of my projects — feel free to reach out at [open.tommie@gmail.com](mailto:open.tommie@gmail.com).
+> 💼 I'm open to work opportunities. I can help across real-time web, embedded systems, and low-level optimization. If you're interested in collaborating — including productizing any of my projects — feel free to reach out at [open.tommie+github@gmail.com](mailto:open.tommie%2Bgithub@gmail.com).
 
 - Location
   - Tokyo, Japan
@@ -95,4 +95,4 @@ This is the most fun I've ever had as a programmer.
 
 - 🐙 GitHub: [@tommie-jp](https://github.com/tommie-jp)
 - 🐦 X: [@tommie_nico](https://x.com/tommie_nico)
-- ✉️  Email: [open.tommie@gmail.com](mailto:open.tommie@gmail.com)
+- ✉️  Email: [open.tommie+github@gmail.com](mailto:open.tommie%2Bgithub@gmail.com)
